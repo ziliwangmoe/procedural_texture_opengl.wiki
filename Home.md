@@ -7,7 +7,9 @@
 I also converted all the instant mode codes to VBO based code. The initial motivation is that I want to implement the bump light, so I need also to input the tangent of a vertex, I didn’t see that the instant mode can do this. And later, I figured that this is a good chance to make clear many of the basic things, like the variety of transform matrix, buffers and so on. Indeed, this took me quite a lot of time.
 
 ![](https://raw.githubusercontent.com/ziliwangmoe/procedural_texture_opengl/master/20160202130936.png)
+
 Bumping procedural dot texture
 
 ![](https://raw.githubusercontent.com/ziliwangmoe/procedural_texture_opengl/master/20160202131012.png)
+
 Noise procedural texture
